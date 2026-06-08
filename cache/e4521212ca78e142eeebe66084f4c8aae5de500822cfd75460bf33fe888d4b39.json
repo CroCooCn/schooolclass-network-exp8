@@ -1,0 +1,79 @@
+{
+  "url": "http://www.baidu.com/",
+  "status": 200,
+  "reason": "OK",
+  "headers": [
+    [
+      "Bdpagetype",
+      "1"
+    ],
+    [
+      "Bdqid",
+      "0x94544344042dfb6c"
+    ],
+    [
+      "Content-Encoding",
+      "gzip"
+    ],
+    [
+      "Content-Type",
+      "text/html; charset=utf-8"
+    ],
+    [
+      "Date",
+      "Mon, 08 Jun 2026 05:15:04 GMT"
+    ],
+    [
+      "P3p",
+      "CP=\" OTI DSP COR IVA OUR IND COM \""
+    ],
+    [
+      "P3p",
+      "CP=\" OTI DSP COR IVA OUR IND COM \""
+    ],
+    [
+      "Server",
+      "BWS/1.1"
+    ],
+    [
+      "Set-Cookie",
+      "BAIDUID=224B11F5403ECA0EC5313C33E2534898:FG=1; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com"
+    ],
+    [
+      "Set-Cookie",
+      "BIDUPSID=224B11F5403ECA0EC5313C33E2534898; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com"
+    ],
+    [
+      "Set-Cookie",
+      "PSTM=1780895704; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com"
+    ],
+    [
+      "Set-Cookie",
+      "BAIDUID=224B11F5403ECA0EC567FC55B6AA2695:FG=1; max-age=31536000; expires=Tue, 08-Jun-27 05:15:04 GMT; domain=.baidu.com; path=/; version=1; comment=bd"
+    ],
+    [
+      "Set-Cookie",
+      "BDSVRTM=2; path=/"
+    ],
+    [
+      "Set-Cookie",
+      "BD_HOME=1; path=/"
+    ],
+    [
+      "Tr_id",
+      "super_0x94544344042dfb6c"
+    ],
+    [
+      "Traceid",
+      "1780895704192526490610688241775063989100"
+    ],
+    [
+      "X-Ua-Compatible",
+      "IE=Edge,chrome=1"
+    ],
+    [
+      "X-Xss-Protection",
+      "1;mode=block"
+    ]
+  ]
+}
